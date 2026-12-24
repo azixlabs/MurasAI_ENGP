@@ -672,9 +672,6 @@ MurasAI находится в активной разработке.
 <p align="center">
   <strong>MurasAI ENGP</strong>
   <br />
-  <em>Building the Future of Education.</em>
-  <br />
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F7F7F7&width=435&lines=Building+the+Future+of+Education." alt="Typing SVG" /></a>
-  <br /><br />
   Кыргызстан 🇰🇬
 </p>
