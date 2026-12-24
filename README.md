@@ -10,7 +10,10 @@
 
 ---
 
-<img src="https://cdn.simpleicons.org/typescript" alt="TypeScript" width="32" height="32" />
+<img src="https://cdn.simpleicons.org/typescript" alt="TypeScript" width="64" height="64" />
+<img src="https://simpleicons.org/?q=next&slug=nextdotjs" alt="TypeScript" width="64" height="64" />
+
+![Next JS](https://img.shields.io/badge/Next-%23000.svg?style=for-the-badge&logo=next.js&logoColor=white)
 ## 1. О проекте
 
 **MurasAI ENGP** — это масштабируемая цифровая образовательная платформа, предназначенная для объединения и автоматизации образовательных процессов школ, колледжей и университетов.
